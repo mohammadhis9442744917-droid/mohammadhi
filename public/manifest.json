@@ -1,0 +1,9 @@
+{
+  "name": "RISEFLOW AI",
+  "short_name": "RISEFLOW",
+  "description": "Create. Rise. Repeat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0e12",
+  "theme_color": "#0e0e12"
+}
